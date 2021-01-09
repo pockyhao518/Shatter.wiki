@@ -5,4 +5,4 @@ SplitDumb will be your best support!
 
 Convenience, Fast and stress free!
 
-~~Let's share your experience with friends~~
+Let's share your experience with friends.
