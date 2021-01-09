@@ -1,4 +1,4 @@
-Welcome to the SplitDumb wiki!
+Welcome to the Shatter wiki!
 
 If you are worry about split bill with your friends,
 SplitDumb will be your best support!
