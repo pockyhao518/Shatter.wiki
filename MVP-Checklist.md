@@ -35,3 +35,15 @@ Adequate styling
 Smooth, bug-free navigation
 
 Adequate and appropriate seeds to demonstrate the feature
+
+Friending
+
+Bills
+
+Transaction History
+
+Comments
+
+Bonus: Groups
+
+Bonus: Fake “checkout”
