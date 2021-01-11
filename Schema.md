@@ -51,7 +51,7 @@
 
 * creater_id references users
 
-## **`Friend-Paid`**
+## **`Friend_Paid`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
