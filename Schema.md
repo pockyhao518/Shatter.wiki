@@ -7,6 +7,7 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at	  | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
 index on username
 
 ## **`Bills`**
@@ -21,6 +22,7 @@ index on username
 | owner_id     | integer   | not null, foreign key |
 | split_number | integer   | not null              |
 | group_id     | integer   | foreign key           |
+
 equal, inclusion: {in: ["true", "false"] }
 owner_id references users
 group_id references groups
@@ -34,6 +36,7 @@ group_id references groups
 | created_at  | datetime  | not_null              |
 | updated_at  | datetime  | not_null              |
 | group_id    | integer   |                       |
+
 bill_id references bills
 leader_id references users
 group_id references group
