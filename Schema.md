@@ -8,7 +8,7 @@
 | created_at	  | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on username
+* index on username
 
 ## **`Bills`**
 | column name  | data type | details               |
@@ -23,9 +23,9 @@ index on username
 | split_number | integer   | not null              |
 | group_id     | integer   | foreign key           |
 
-equal, inclusion: {in: ["true", "false"] }
-owner_id references users
-group_id references groups
+* equal, inclusion: {in: ["true", "false"] }
+* owner_id references users
+* group_id references groups
 
 ## **`Friends`**
 | column name | data type | details               |
@@ -37,6 +37,6 @@ group_id references groups
 | updated_at  | datetime  | not_null              |
 | group_id    | integer   |                       |
 
-bill_id references bills
-leader_id references users
-group_id references group
+* bill_id references bills
+* leader_id references users
+* group_id references group
