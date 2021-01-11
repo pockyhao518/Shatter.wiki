@@ -1,5 +1,13 @@
 {
+
   entities: {
+    users: {
+    
+    },
+
+    bills: {
+
+    },
 
   }
 
@@ -14,4 +22,5 @@
   session: {
 
   }
+
 }
