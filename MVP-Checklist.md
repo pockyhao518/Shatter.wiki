@@ -37,7 +37,7 @@ This is a Splitwise clone, is a tool to help you split bills with friends, so th
 * Logged in users can create groups
 * Group will contain the friends who gonna share the bill for event
 
-### 9. Calculate (1 day)
+### 9. Calculate (1.5 days)
 * Ask how many people for the bill
 * Set up the way to split
 * Show how much everyone gonna paid
