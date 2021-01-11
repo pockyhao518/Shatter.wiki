@@ -40,3 +40,26 @@
 * bill_id references bills
 * leader_id references users
 * group_id references group
+
+## **`Groups`**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| creater_id  | integer   | not null, foreign key |
+| update_at   | datetime  | not_null              |
+| create_at   | datetime  | not_null              |
+
+* creater_id references users
+
+## **`Friend-Paid`**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| friend_id   | integer   | not null, foreign key |
+| bill_id     | integer   | not_null, foreign key |
+| update_at   | datetime  | not_null              |
+| create_at   | datetime  | not_null              |
+| amount      | float     | not null              |
+
+* friend_id references friends
+* bill_id references bills
