@@ -5,6 +5,7 @@
 | username        | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
 | created_at	  | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -17,11 +18,11 @@
 | amount       | float     | not null              |
 | equal        | bollean   | not null              |
 | description  | string    |                       |
+| owner_id     | integer   | not null, foreign key |
+| date         | date      | not null              |
+| group_id     | integer   | foreign key           |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
-| owner_id     | integer   | not null, foreign key |
-| split_number | integer   | not null              |
-| group_id     | integer   | foreign key           |
 
 * equal, inclusion: {in: ["true", "false"] }
 * owner_id references users
