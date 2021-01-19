@@ -8,9 +8,9 @@
 * Bill component
 * BillIndex
 ### `/dashboard`
-* CenterColumn component
-* LeftSideBar component
-* RightSideBar component
+* CenterColumn component(indexItem)
+* LeftSideBar component(index containers)
+* RightSideBar component(summary & trend)
 ### `/activity`
 * recent bill
 ### `/groups/new`
