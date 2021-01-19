@@ -2,11 +2,11 @@
 * GET / StaticPagesController#root
 ## API Endpoints
 ### users
-* GET /api/users/ - return multiple user for search
+* GET api/users/ - return multiple user for search
 * POST /api/users/ - sign up
 ### session
-* POST /api/session/ - log in
-* DELETE /api/session/ - log out
+* POST api/session/ - log in
+* DELETE api/session/ - log out
 ### friends
 * GET api/friends/ - fetches all friends
 * POST api/friends/ - creates a new friend
