@@ -33,25 +33,25 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| bill_id     | integer   |                       |
-| leader_id   | integer   | not null, foreign key |
+| bill_id     | integer   |                       |xx
+| user_id     | integer   | not null, foreign key |
+| group_id    | integer   |                       |
 | created_at  | datetime  | not_null              |
 | updated_at  | datetime  | not_null              |
-| group_id    | integer   |                       |
 
 * bill_id references bills
-* leader_id references users
+* user_id references users
 * group_id references group
 
 ## **`Groups`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| creater_id  | integer   | not null, foreign key |
+| auther_id   | integer   | not null, foreign key |
 | update_at   | datetime  | not_null              |
 | create_at   | datetime  | not_null              |
 
-* creater_id references users
+* auther_id references users
 
 ## **`Friend_Paid`**
 | column name | data type | details               |
