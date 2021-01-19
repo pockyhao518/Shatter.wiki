@@ -17,9 +17,10 @@
 | id           | integer   | not null, primary key |
 | amount       | float     | not null              |
 | equal        | bollean   | not null              |
-| description  | string    |                       |
+| description  | string    | not null              |
 | owner_id     | integer   | not null, foreign key |
 | date         | date      | not null              |
+| note         | text      |              |
 | group_id     | integer   | foreign key           |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
