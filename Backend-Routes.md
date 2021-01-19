@@ -2,7 +2,7 @@
 * GET / StaticPagesController#root
 ## API Endpoints
 ### users
-* GET /api/users/ - return current user 
+* GET /api/users/ - return multiple user for search
 * POST /api/users/ - sign up
 ### session
 * POST /api/session/ - log in
@@ -20,5 +20,6 @@
 ### bills
 * GET api/bills/ - fetches all bills
 * GET api/bills/:bills_id - fetches single bill 
+* POST api/bills/ - create new bill
 * PATCH api/bills/:bills_id - update bill
 * DELETE api/bills/:bills_id - remove bill
