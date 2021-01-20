@@ -1,7 +1,7 @@
 Welcome to the Shatter wiki!
 
 If you are worry about split bill with your friends,
-SplitDumb will be your best support!
+Shatter will be your best support!
 
 Convenience, Fast and stress free!
 
