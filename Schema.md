@@ -18,50 +18,58 @@
 | amount       | float     | not null              |
 | equal        | bollean   | not null              |
 | description  | string    | not null              |
-| owner_id     | integer   | not null, foreign key |
+| author_id    | integer   | not null, foreign key |
 | date         | date      | not null              |
 | note         | text      |                       |
-| group_id     | integer   | foreign key           |
+| group_id     | integer   |                       |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
 * equal, inclusion: {in: ["true", "false"] }
-* owner_id references users
-* group_id references groups
+* author_id references current user
+* group_id references group
 
 ## **`Friends`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| bill_id     | integer   |                       |xx
+| name        | string    | not null              |
+| email       | string    | not null              |
 | user_id     | integer   | not null, foreign key |
-| group_id    | integer   |                       |
 | created_at  | datetime  | not_null              |
 | updated_at  | datetime  | not_null              |
 
-* bill_id references bills
-* user_id references users
-* group_id references group
+* user_id references user who have this friend
 
 ## **`Groups`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| auther_id   | integer   | not null, foreign key |
+| name        | string    | not null              |
 | update_at   | datetime  | not_null              |
 | create_at   | datetime  | not_null              |
 
-* auther_id references users
 
-## **`Friend_Paid`**
+## **`Members`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| friend_id   | integer   | not null, foreign key |
-| bill_id     | integer   | not_null, foreign key |
+| member_id   | integer   | not null              |
+| group_id    | integer   | not null              |
+| update_at   | datetime  | not_null              |
+| create_at   | datetime  | not_null              |
+
+* member_id references member of group
+* group_id references group
+
+## **`Payer`**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| payer_id    | integer   | not_null, foreign key |
 | update_at   | datetime  | not_null              |
 | create_at   | datetime  | not_null              |
 | amount      | float     | not null              |
 
-* friend_id references friends
-* bill_id references bills
+* payer_id references users gonna pay for this bill
+* bill_id references bill to be paid
