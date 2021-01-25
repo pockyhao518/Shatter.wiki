@@ -33,8 +33,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| email       | string    | not null              |
+| friend_id   | integer   | not null              |
 | user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not_null              |
 | updated_at  | datetime  | not_null              |
