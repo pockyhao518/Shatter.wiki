@@ -61,14 +61,15 @@
 * member_id references member of group
 * group_id references group
 
-## **`Payer`**
+## **`Split`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | payer_id    | integer   | not_null, foreign key |
+| bill_id     | integer   | not_null, foreign key |
+| amount      | float     | not null              |
 | update_at   | datetime  | not_null              |
 | create_at   | datetime  | not_null              |
-| amount      | float     | not null              |
 
 * payer_id references users gonna pay for this bill
 * bill_id references bill to be paid
